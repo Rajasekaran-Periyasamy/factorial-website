@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factorial Industries</title>
+<meta name="claude:search" content="Business website for Factorial Industries, a packing materials manufacturer in Chennai. Visitors browse polythene film, poly bags, foam and other packing products, read about quality and the plant, and send an enquiry. Blue and gold from the company logo, with an illustrated scene of film rolls unwinding into bags and foam.">
+<meta name="description" content="Factorial Industries, Ambattur, Chennai: manufacturer and supplier of LDPE and LLDPE film, poly bags, shrink and stretch film, EPE foam, bubble bags and packing materials. ISO 9001:2015 certified.">
+<link rel="icon" href="mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday business: a trustworthy B2B supplier, plain and exact
+   IDEA the company's own product sheet and roll label: royal blue of the logo, milky film, precise specs
+   PICTURE a wide scene of a film roll unwinding a translucent sheet that turns into bags, foam and a wrapped pallet
+   COLOUR white ground, the logo blue #0b3486 as the dominant field, milky film blue as support, the logo gold #c99b00 for actions
+   TYPE Archivo 800 for headings + Inter for text
+   LAYOUT title across the top of a blue band with key facts beside it, scene full width beneath; phone stacks title, scene, facts */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#06112b);--ink:light-dark(#0c1a3a,#eef2ff);--mute:light-dark(#4a5572,#b3bedc);--blue:light-dark(#0b3486,#1a47a8);--deep:light-dark(#082766,#061a45);--film:light-dark(#eaf0fa,#0f1e45);--line:light-dark(#d5dbea,#243766);--act:#c99b00;--card:light-dark(#ffffff,#0c1a3f)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 12px}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.lead{font-size:17px;color:var(--mute);max-width:62ch}
+.tc{display:inline-block;font:600 12px/1.4 Inter,sans-serif;color:#8a3b00;background:#ffe7c2;border-radius:99px;padding:2px 9px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.draft{background:#fff4dc;color:#5c3900;font-size:14px;padding:8px max(5vw,16px);text-align:center}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+.nav img{height:44px;width:auto;display:block}
+.lg-d{display:none!important}
+:root[data-theme=dark] .lg-l{display:none!important}
+:root[data-theme=dark] .lg-d{display:block!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-l{display:none!important}:root:not([data-theme=light]) .lg-d{display:block!important}}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto;font-weight:500;font-size:15px}
+.nav nav a{text-decoration:none;padding:10px 0}
+.nav nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.btn.go{background:var(--act);color:#151000}
+.btn.go:hover{background:#dfae0c}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.hero{background:var(--blue);color:#fff;padding-bottom:0}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 48px;align-items:end}
+.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:800}
+.hero p{color:#e2e8fb;font-size:18px;max-width:56ch;margin-top:16px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.3)}
+.facts div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.3)}
+.facts div:nth-child(odd){padding-right:14px}
+.facts b{display:block;font:800 22px/1.15 Archivo,sans-serif;white-space:nowrap}
+.facts span{font-size:14px;color:#cdd8f5}
+.scene{display:block;width:100%;height:clamp(200px,26vw,340px);margin-top:28px}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:28px}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;display:flex;gap:14px}
+.prod svg{flex:none;width:44px;height:44px}
+.prod p{font-size:15px;color:var(--mute);margin:6px 0 0}
+.spec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;margin-top:44px;align-items:start}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;width:38%;color:var(--mute)}
+.film{background:var(--film)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+.cols ul{margin:8px 0 0;padding-left:18px;color:var(--mute)}
+.cols li{margin-bottom:6px}
+.inds{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.inds span{background:var(--blue);color:#fff;border-radius:99px;padding:8px 16px;font-weight:600;font-size:15px}
+.plant{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:18px}
+.plant div{border-left:3px solid var(--blue);padding:4px 0 4px 14px}
+.plant b{display:block}
+.plant span{font-size:14px;color:var(--mute)}
+.clients{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.clients div{background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:90px;display:grid;place-items:center;font:700 20px/1.2 Archivo,sans-serif;text-align:center;padding:12px;color:var(--blue)}
+.contact{background:var(--deep);color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:start}
+.contact .lead{color:#cdd8f5}
+dl{margin:20px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+dt{color:#aebde6;font-size:14px;padding-top:2px}
+dd{margin:0;font-weight:500}
+dd a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
+form{background:var(--card);color:var(--ink);border-radius:14px;padding:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:5px;font-size:14px;font-weight:600}
+label.full{grid-column:1/-1}
+input,select,textarea{font:16px Inter,sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:96px;resize:vertical}
+#sent{grid-column:1/-1;margin:0;font-size:14px;color:var(--mute)}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+.fwrap{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:900px){.hgrid,.spec,.cgrid{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.clients{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.nav nav{order:3;width:100%;margin-left:0;gap:16px;overflow-x:auto}.nav .btn{margin-left:auto}form{grid-template-columns:minmax(0,1fr)}th{width:42%}th,td{padding:8px 6px}}
+@media(prefers-reduced-motion:no-preference){.sheet{animation:drift 9s ease-in-out infinite alternate}}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a href="#top" aria-label="Factorial Industries home"><img class="lg-l" src="logo.png" alt="Factorial Industries" width="140" height="44"><img class="lg-d" src="logo-light.png" alt="Factorial Industries" width="140" height="44"></a>
+    <nav aria-label="Main"><a href="#products">Products</a><a href="#industries">Industries</a><a href="#quality">Quality</a><a href="#clients">Clients</a><a href="#contact">Contact</a></nav>
+    <a class="btn go" href="#contact">Request a quote</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <h1>Polythene film, bags and packing materials, made in Chennai</h1>
+        <p>Factorial Industries manufactures, supplies and trades packing materials for automobile, pharmaceutical, chemical and food-processing companies, from our plant in SIDCO Industrial Estate, Ambattur.</p>
+        <div class="ctas"><a class="btn go" href="#contact">Request a quote</a><a class="btn ghost" href="#products">See our products</a></div>
+      </div>
+      <div class="facts">
+        <div><b>Since 2017</b><span>Manufacturing in Ambattur</span></div>
+        <div><b>ISO 9001:2015</b><span>Certified quality system</span></div>
+        <div><b>60–200 µm</b><span>PE film thickness</span></div>
+        <div><b>4″–60″</b><span>Film widths, 100–1524 mm</span></div>
+      </div>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="rb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#dcecf8"/><stop offset="1" stop-color="#9fb8e0"/></linearGradient>
+      <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity=".85"/><stop offset="1" stop-color="#cfe6ff" stop-opacity=".35"/></linearGradient>
+      <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#bcd6f2" stop-opacity=".7"/></linearGradient>
+      <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2c70"/><stop offset="1" stop-color="#061c4c"/></linearGradient>
+      <g id="b1"><rect x="0" y="0" width="74" height="92" rx="5" fill="url(#bag)"/><rect x="0" y="0" width="74" height="9" rx="3" fill="#ffffff" opacity=".9"/><line x1="8" y1="20" x2="40" y2="20" stroke="#8fb0de" stroke-width="3"/></g>
+      <g id="pr"><rect x="0" y="0" width="58" height="150" fill="url(#rb)" opacity=".55"/><ellipse cx="58" cy="75" rx="16" ry="75" fill="#eaf4fc" opacity=".6"/></g>
+    </defs>
+    <rect x="0" y="250" width="1200" height="90" fill="url(#fl)"/>
+    <rect x="0" y="250" width="1200" height="3" fill="#c99b00"/>
+    <use href="#pr" x="40" y="96"/><use href="#pr" x="1040" y="96"/><use href="#pr" x="1110" y="110" opacity=".7"/>
+    <ellipse cx="250" cy="262" rx="190" ry="12" fill="#041638" opacity=".55"/>
+    <rect x="110" y="96" width="260" height="160" rx="2" fill="url(#rb)"/>
+    <rect x="110" y="96" width="260" height="10" fill="#ffffff" opacity=".9"/>
+    <ellipse cx="370" cy="176" rx="34" ry="80" fill="#f4f9fe"/>
+    <ellipse cx="370" cy="176" rx="27" ry="64" fill="none" stroke="#c8dcf2" stroke-width="2"/>
+    <ellipse cx="370" cy="176" rx="20" ry="48" fill="none" stroke="#c8dcf2" stroke-width="2"/>
+    <ellipse cx="370" cy="176" rx="12" ry="28" fill="#b98d55"/>
+    <ellipse cx="370" cy="176" rx="7" ry="17" fill="#5a3d18"/>
+    <g class="sheet">
+      <path d="M370 96 C 470 90 520 150 600 196 C 640 220 700 234 760 236 L 760 252 C 690 252 630 240 584 214 C 510 172 460 112 370 112 Z" fill="url(#sh)"/>
+    </g>
+    <ellipse cx="660" cy="258" rx="60" ry="6" fill="#041638" opacity=".5"/>
+    <use href="#b1" x="610" y="160" transform="rotate(-6 647 206)"/>
+    <use href="#b1" x="660" y="158"/>
+    <ellipse cx="850" cy="258" rx="70" ry="7" fill="#041638" opacity=".5"/>
+    <g id="foam">
+      <rect x="790" y="214" width="122" height="38" rx="4" fill="#ffffff"/>
+      <rect x="790" y="182" width="122" height="34" rx="4" fill="#f3f7fc"/>
+      <rect x="790" y="152" width="122" height="32" rx="4" fill="#ffffff"/>
+      <path d="M790 168 q8 -6 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t10 0" fill="none" stroke="#d3e0f0" stroke-width="2"/>
+      <path d="M790 199 q8 -6 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t10 0" fill="none" stroke="#d3e0f0" stroke-width="2"/>
+      <path d="M790 233 q8 -6 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t10 0" fill="none" stroke="#d3e0f0" stroke-width="2"/>
+      <rect x="818" y="160" width="20" height="16" rx="2" fill="#dbe6f4"/><rect x="862" y="160" width="20" height="16" rx="2" fill="#dbe6f4"/>
+    </g>
+    <ellipse cx="1000" cy="260" rx="74" ry="7" fill="#041638" opacity=".5"/>
+    <rect x="936" y="240" width="128" height="16" fill="#b98d55"/><rect x="936" y="240" width="128" height="4" fill="#d9ae76"/>
+    <rect x="944" y="146" width="112" height="94" fill="#c79a5e"/>
+    <rect x="944" y="146" width="112" height="94" fill="url(#sh)"/>
+    <path d="M944 166 L1056 156 M944 190 L1056 180 M944 214 L1056 204" stroke="#ffffff" stroke-opacity=".7" stroke-width="2"/>
+    <rect x="944" y="146" width="10" height="94" fill="#ffffff" opacity=".35"/>
+  </svg>
+</section>
+
+<section class="band" id="products">
+  <div class="wrap">
+    <h2>Products</h2>
+    <p class="lead">Made to your size, thickness and quantity. We manufacture polyethylene film and bags in house and supply the allied packing materials that go with them.</p>
+    <div class="prods" id="prodlist"></div>
+    <div class="spec">
+      <div>
+        <h3>LDPE / LLDPE film at a glance</h3>
+        <p class="lead" style="margin-top:8px">Blown film from virgin and co-polymer LDPE and LLDPE grades. We adjust the blend to the job: LDPE for clarity and sealing, LLDPE for tensile, tear and puncture strength.</p>
+        <p class="lead">Typical uses include bags and pouches, pallet covers and liners, shrink and stretch sheeting, lamination film, and anti-static or VCI base film. Batch Certificate of Analysis on request.</p>
+      </div>
+      <div class="scroll"><table><tbody id="spectable"></tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<section class="band film" id="industries">
+  <div class="wrap">
+    <h2>Who we pack for</h2>
+    <p class="lead">Our packing materials protect components, chemicals, medicines and food through storage and transport.</p>
+    <div class="inds"><span>Automobile</span><span>Pharmaceutical</span><span>Chemical</span><span>Food processing</span></div>
+    <div class="cols">
+      <div><h3>Protect parts in transit</h3><ul><li>Foam partitions and profile boxes cut to the part</li><li>Anti-static and VCI bags</li><li>Bubble bags and pallet covers</li></ul></div>
+      <div><h3>Keep moisture and dust out</h3><ul><li>PE film with a good moisture barrier</li><li>Heat-sealable bags and pouches</li><li>Food-contact grade film on request</li></ul></div>
+      <div><h3>Load and dispatch</h3><ul><li>Stretch and shrink film for pallets</li><li>PP and PET strapping rolls</li><li>Bubble bags for finished parts</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="quality">
+  <div class="wrap">
+    <h2>Quality and our plant</h2>
+    <div class="cols" style="margin-top:12px">
+      <div><h3>ISO 9001:2015 certified</h3><p class="lead" style="margin-top:8px">Our quality system covers production from resin to dispatch. Film is made from virgin resin for food-contact orders, and PE film is recyclable (resin code 4).</p></div>
+      <div><h3>Documents for your supplier file</h3><ul><li>Product Data Sheet for each product</li><li>Material Safety Data Sheet (GHS format)</li><li>Certificate of Analysis per batch</li><li>EU PPWR declarations of conformity for export packaging</li></ul></div>
+      <div><h3>Our plant</h3><p class="lead" style="margin-top:8px">About 5,000 sq ft in SIDCO Industrial Estate, Ambattur, with a team of around 20.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band film" id="clients">
+  <div class="wrap">
+    <h2>Trusted by manufacturers</h2>
+    <p class="lead">Some of the companies we supply with packing materials.</p>
+    <div class="clients"><div>FCC Clutches</div><div>Electromag</div><div>MAHLE</div><div>SKF Bearings</div></div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Request a quote</h2>
+      <p class="lead">Tell us the product, size, thickness and quantity, and we'll come back with a price and lead time.</p>
+      <dl>
+        <dt>Address</dt><dd>No. 224B, 9th Street, Sector II, North Phase, SIDCO Industrial Estate, Ambattur, Chennai 600 098, Tamil Nadu</dd>
+        <dt>Phone</dt><dd><a href="tel:+919941349048">+91 99413 49048</a></dd>
+        <dt>Email</dt><dd><a href="mailto:info@factorial.co.in">info@factorial.co.in</a></dd>
+        <dt>GSTIN</dt><dd>33ALTPR3722L1ZL</dd>
+      </dl>
+    </div>
+    <form id="enq" novalidate>
+      <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+      <label for="f-co">Company<input id="f-co" name="company" autocomplete="organization"></label>
+      <label for="f-ph">Phone<input id="f-ph" name="phone" type="tel" autocomplete="tel"></label>
+      <label for="f-em">Email<input id="f-em" name="email" type="email" autocomplete="email" required></label>
+      <label for="f-pr" class="full">Product<select id="f-pr" name="product"></select></label>
+      <label for="f-msg" class="full">Size, thickness and quantity<textarea id="f-msg" name="message" placeholder="For example: LDPE bags, 300 x 450 mm, 100 micron, 50,000 nos per month"></textarea></label>
+      <button class="btn go" type="submit">Send enquiry</button>
+      <p id="sent" role="status">Sending opens your email app with your enquiry addressed to info@factorial.co.in.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fwrap">
+    <span>© Factorial Industries, Ambattur, Chennai. ISO 9001:2015 certified.</span>
+    <span>factorial.co.in</span>
+  </div>
+</footer>
+
+<script>
+{
+const P=[
+ ["LDPE / LLDPE film and rolls","Flat sheeting, centre-folded, gusseted and tubing, 60–200 micron, 4″–60″ wide.","roll"],
+ ["Poly bags","2D and 3D bags, made to size, plain or printed.","bag"],
+ ["Shrink film","For bundling and sealing goods and pallets.","roll"],
+ ["Stretch film","Pallet wrap for secure, dust-free dispatch.","roll"],
+ ["EPE foam profiles and boxes","Foam partitions and profile boxes cut to your component.","foam"],
+ ["PP partitions","Partitions and separators for parts in boxes and bins.","part"],
+ ["Bubble bags","Cushioned bags for delicate and finished parts.","bag"],
+ ["UV-stabilised and anti-static bags","UV grade for outdoor use; anti-static and VCI base film.","bag"],
+ ["Strapping rolls","PP and PET strapping for cartons and pallets.","roll"]
+];
+const ic={
+ roll:'<svg viewBox="0 0 44 44"><rect x="4" y="12" width="28" height="22" fill="#d9e8f7"/><ellipse cx="32" cy="23" rx="6" ry="11" fill="#0b3486"/><ellipse cx="32" cy="23" rx="2.5" ry="4.5" fill="#fff"/></svg>',
+ bag:'<svg viewBox="0 0 44 44"><rect x="9" y="6" width="26" height="32" rx="3" fill="#d9e8f7"/><rect x="9" y="6" width="26" height="5" rx="2" fill="#0b3486"/></svg>',
+ foam:'<svg viewBox="0 0 44 44"><rect x="5" y="10" width="34" height="9" rx="2" fill="#0b3486"/><rect x="5" y="20" width="34" height="9" rx="2" fill="#d9e8f7"/><rect x="5" y="30" width="34" height="9" rx="2" fill="#0b3486"/></svg>',
+ part:'<svg viewBox="0 0 44 44"><rect x="5" y="8" width="34" height="28" fill="none" stroke="#0b3486" stroke-width="3"/><path d="M16 8v28M28 8v28M5 22h34" stroke="#0b3486" stroke-width="2"/></svg>',
+ label:'<svg viewBox="0 0 44 44"><rect x="6" y="9" width="32" height="26" rx="3" fill="#d9e8f7"/><path d="M12 15v14M15 15v14M19 15v14M21 15v14M25 15v14M29 15v14M32 15v14" stroke="#0b3486" stroke-width="2"/></svg>'
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('prodlist').innerHTML=P.map(p=>`<div class="prod">${ic[p[2]]}<div><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p></div></div>`).join('');
+const S=[
+ ["Thickness","60–200 micron (24–80 gauge), ±10%"],
+ ["Width","4″–60″ (100–1524 mm), ±2 mm"],
+ ["Forms","Flat film, centre-folded, gusseted, tubing, converted bags"],
+ ["Roll length","To order, typically 100–500 m"],
+ ["Core","3″ or 6″ paper or plastic core"],
+ ["Colours","Natural, milky white, black, custom or printed"],
+ ["Options","UV stabiliser, colour masterbatch, slip and anti-block, food-contact grade"],
+ ["Shelf life","12 months in cool, dry, covered storage"]
+];
+document.getElementById('spectable').innerHTML=S.map(r=>`<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td></tr>`).join('');
+const M=[
+ ["Mono-layer blown film extruder","15 MT a month, 100–600 mm wide, 50–150 micron"],
+ ["Bottom sealing machine","700 mm wide, 20 MT a month"],
+ ["Side sealing machine","700 mm wide, 25 MT a month"],
+ ["Label printing machine","4-colour, 200 mm, 15 lakh labels a month"],
+ ["Label converting machine","200 mm, 15 lakh labels a month"]
+];
+const sel=document.getElementById('f-pr');
+sel.innerHTML=P.map(p=>`<option>${esc(p[0])}</option>`).join('')+'<option>Something else</option>';
+document.getElementById('enq').addEventListener('submit',e=>{
+ e.preventDefault();
+ const f=e.target,out=document.getElementById('sent');
+ if(!f.elements.name.value.trim()||!f.elements.email.value.includes('@')){out.textContent='Please add your name and a valid email so we can reply.';return}
+ const v=k=>f.elements[k].value.trim();
+ const body=['Name: '+v('name'),'Company: '+v('company'),'Phone: '+v('phone'),'Email: '+v('email'),'Product: '+v('product'),'','Requirement:',v('message')].join('\n');
+ location.href='mailto:info@factorial.co.in?subject='+encodeURIComponent('Enquiry: '+v('product'))+'&body='+encodeURIComponent(body);
+ out.textContent='Your email app should open with the enquiry ready to send. If it does not, write to info@factorial.co.in or call +91 99413 49048.';
+});
+}
+</script>
+</body>
+</html>
