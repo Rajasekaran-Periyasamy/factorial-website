@@ -63,6 +63,9 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92
 .prod{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;display:flex;gap:14px}
 .prod svg{flex:none;width:44px;height:44px}
 .prod p{font-size:15px;color:var(--mute);margin:6px 0 0}
+.prod.ph{flex-direction:column;padding-top:0;overflow:hidden}
+.pics{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;margin:0 -18px}
+.pics img{display:block;width:100%;height:190px;object-fit:cover;background:var(--film)}
 .spec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px;margin-top:44px;align-items:start}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px}
@@ -256,15 +259,17 @@ footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
 <script>
 {
 const P=[
- ["LDPE / LLDPE film and rolls","Flat sheeting, centre-folded, gusseted and tubing, 60–200 micron, 4″–60″ wide.","roll"],
- ["Poly bags","2D and 3D bags, made to size, plain or printed.","bag"],
+ ["LDPE / LLDPE film and rolls","Flat sheeting, centre-folded, gusseted and tubing, 60–200 micron, 4″–60″ wide.","roll",[["poly-rolls.jpg","Roll of blue polythene film on a winding machine"]]],
+ ["Poly bags","2D and 3D bags, made to size, plain or printed.","bag",[["poly-bag-1.jpg","Filter element sealed in a clear poly bag"],["poly-bag-4.jpg","Metal bearing packed in a clear poly bag"]]],
  ["Shrink film","For bundling and sealing goods and pallets.","roll"],
- ["Stretch film","Pallet wrap for secure, dust-free dispatch.","roll"],
+ ["Stretch film","Pallet wrap for secure, dust-free dispatch.","roll",[["stretch-film.jpg","Pallet load wrapped in stretch film beside a forklift"]]],
  ["EPE foam profiles and boxes","Foam partitions and profile boxes cut to your component.","foam"],
  ["PP partitions","Partitions and separators for parts in boxes and bins.","part"],
  ["Bubble bags","Cushioned bags for delicate and finished parts.","bag"],
- ["UV-stabilised and anti-static bags","UV grade for outdoor use; anti-static and VCI base film.","bag"],
- ["Strapping rolls","PP and PET strapping for cartons and pallets.","roll"]
+ ["UV-stabilised and anti-static bags","UV grade for outdoor use; anti-static and VCI base film.","bag",[["poly-bag-2.jpg","Metal chain packed in a clear anti-static poly bag"]]],
+ ["VCI bags","Corrosion-inhibiting bags that keep metal parts rust-free in storage and transit.","bag",[["vci-bag.webp","Metal valve body packed in a blue VCI bag"]]],
+ ["Industrial PE bags","Heavy-duty PE bags for components, spares and gaskets.","bag",[["poly-bag-3.jpg","Engine gasket packed in a clear industrial PE bag"]]],
+ ["PET and PP box straps","PP and PET strapping for cartons and pallets.","roll",[["pet-pp-strap.jpg","Pallet of stacked goods secured with green PET strapping"]]]
 ];
 const ic={
  roll:'<svg viewBox="0 0 44 44"><rect x="4" y="12" width="28" height="22" fill="#d9e8f7"/><ellipse cx="32" cy="23" rx="6" ry="11" fill="#0b3486"/><ellipse cx="32" cy="23" rx="2.5" ry="4.5" fill="#fff"/></svg>',
@@ -274,7 +279,7 @@ const ic={
  label:'<svg viewBox="0 0 44 44"><rect x="6" y="9" width="32" height="26" rx="3" fill="#d9e8f7"/><path d="M12 15v14M15 15v14M19 15v14M21 15v14M25 15v14M29 15v14M32 15v14" stroke="#0b3486" stroke-width="2"/></svg>'
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById('prodlist').innerHTML=P.map(p=>`<div class="prod">${ic[p[2]]}<div><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p></div></div>`).join('');
+document.getElementById('prodlist').innerHTML=P.map(p=>p[3]?`<div class="prod ph"><div class="pics">${p[3].map(i=>`<img src="images/${i[0]}" alt="${esc(i[1])}" width="612" height="408" loading="lazy" decoding="async">`).join('')}</div><div><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p></div></div>`:`<div class="prod">${ic[p[2]]}<div><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p></div></div>`).join('');
 const S=[
  ["Thickness","60–200 micron (24–80 gauge), ±10%"],
  ["Width","4″–60″ (100–1524 mm), ±2 mm"],
