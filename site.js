@@ -1,4 +1,11 @@
 (()=>{
+const mb=document.querySelector('.mbtn');
+if(mb){
+ const nv=mb.closest('.nav');
+ const set=o=>{nv.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Menu')};
+ mb.addEventListener('click',()=>set(!nv.classList.contains('open')));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nv.classList.contains('open')){set(false);mb.focus()}});
+}
 const f=document.getElementById('enq');
 if(f){
  const q=new URLSearchParams(location.search).get('product');const sel=f.elements.product;
