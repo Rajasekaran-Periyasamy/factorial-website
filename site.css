@@ -93,10 +93,10 @@ footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underlin
 .hero h1{font-size:clamp(44px,7.2vw,104px);line-height:.95;letter-spacing:-.035em;max-width:16ch;margin:0 auto;color:#fff}
 .hero .sub{color:#dfe7fb;margin:22px auto 26px;max-width:48ch}
 .stagepics{max-width:1200px;margin:clamp(36px,5vw,64px) auto 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;transform:translateY(40px);text-align:left}
-.stagepics a{text-decoration:none;color:var(--mute)}
-.stagepics img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block;box-shadow:0 18px 40px rgba(0,20,60,.25)}
-.stagepics span{display:block;font-size:var(--t-s);margin-top:8px}
-.stagepics a:hover span{color:var(--blue-t)}
+.stagepics a{position:relative;display:block;text-decoration:none;color:#fff;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px rgba(0,20,60,.25)}
+.stagepics img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.stagepics span{position:absolute;inset:auto 0 0 0;padding:28px 14px 12px;font-size:var(--t-s);font-weight:600;background:linear-gradient(transparent,rgba(0,20,50,.82))}
+.stagepics a:hover span{text-decoration:underline}
 .hero+.band{padding-top:clamp(72px,9vw,112px)}
 .intro1{max-width:65ch}.intro1 p{margin:0 0 14px}
 @media(max-width:700px){.stagepics{grid-template-columns:repeat(2,minmax(0,1fr))}}
